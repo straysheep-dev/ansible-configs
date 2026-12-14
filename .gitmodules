@@ -90,3 +90,11 @@
 	path = manage_packages
 	url = git@github.com:straysheep-dev/ansible-role-manage_packages.git
 	branch = main
+[submodule "manage_services"]
+	path = manage_services
+	url = git@github.com:straysheep-dev/ansible-role-manage_services.git
+	branch = main
+[submodule "install_uv"]
+	path = install_uv
+	url = git@github.com:straysheep-dev/ansible-role-install_uv.git
+	branch = main
