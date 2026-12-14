@@ -1,0 +1,2 @@
+# Always ignores your real ansible vault if it ever gets written here.
+vault.yml

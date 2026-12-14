@@ -1,0 +1,10 @@
+---
+# inventory/global-vars.yml
+
+# Use this for any variables that should apply to all hosts and groups.
+# Invoking -i <file> is additive.
+
+all:
+  vars:
+    dns_resolvers: ["nextdns"]
+    nextdns_profile: "{{ nextdns_profile_id }}"
